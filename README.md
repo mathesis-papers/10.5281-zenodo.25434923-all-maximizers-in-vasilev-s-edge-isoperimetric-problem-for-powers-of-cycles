@@ -5,13 +5,15 @@
 We answer Vasilev's open question after Theorem 1 (Section 1, p. 79) by classifying all maximizing sets through vertex deletion. For n ≥ 2s+3 and s+1 ≤ k ≤ n−s−1 exactly the cyclic intervals maximize induced edges in the sth power of the cycle. The best nonintervals lose one edge. At n = 2s+2 the maximizing (s+1)-sets are antipodal transversals. When the smaller side has size at most s+1, it must and can form a clique.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25434924](https://doi.org/10.5281/zenodo.25434924)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25434923](https://doi.org/10.5281/zenodo.25434923)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [vasilev-2026-cycle-cube-interior-maximizers](https://mathesis-omega-research.apps.chrono-ai.fun/papers/vasilev-2026-cycle-cube-interior-maximizers?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/vasilev-2026-cycle-cube-interior-maximizers?version=1
+Haobo Ma, Wenlin Zhang (2026). All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles. Mathesis, version 1. https://doi.org/10.5281/zenodo.25434924
 
 ## Statement progress
 
