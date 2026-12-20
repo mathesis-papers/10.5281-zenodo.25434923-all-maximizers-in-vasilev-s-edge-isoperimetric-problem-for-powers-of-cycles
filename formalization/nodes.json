@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:vasilev-2026-cycle-cube-interior-maximizers:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "f894dcccf087066da7c341d937122e8690f57658",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f894dcccf087066da7c341d937122e8690f57658/D5/S3/Combinatorics/Graph/PowerGraphs/CycleCubeIsoperimetry.lean"
+      },
+      "lineage": "collected:vasilev-2026-cycle-cube-interior-maximizers:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vasilev-2026-cycle-cube-interior-maximizers",
+      "scope": "in_scope",
+      "statement": "If $n\\le 2s+1$, every $k$-set attains $\\binom{k}{2}$.\nOtherwise the maximum is\n\\[\n M_s(n,k)=\n \\begin{cases}\n s(k-r)+\\binom r2 & r\\le s+1,\\\\\n sk-\\binom{s+1}{2} & r>s+1.\n \\end{cases}\n\\]\nFor $r\\le s+1$, equality holds exactly when all pairs in $W$ are at\ncyclic distance at most $s$. For $r\\ge s+1$, the second formula also\napplies, and the maximizing sets are exactly\n\\begin{itemize}\n\\item the cyclic intervals if $n\\ge2s+3$,\n\\item the sets taking one vertex from each antipodal pair if $n=2s+2$.\n\\end{itemize}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "vasilev-2026-cycle-cube-interior-maximizers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:vasilev-2026-cycle-cube-interior-maximizers:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f894dcccf087066da7c341d937122e8690f57658",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f894dcccf087066da7c341d937122e8690f57658/D5/S3/Combinatorics/Graph/PowerGraphs/CycleCubeIsoperimetry.lean"
+      },
+      "lineage": "collected:vasilev-2026-cycle-cube-interior-maximizers:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vasilev-2026-cycle-cube-interior-maximizers",
+      "scope": "in_scope",
+      "statement": "If $n\\ge2s+3$ and $s+1\\le k\\le n-s-1$, the maximum among\nnonintervals is $sk-\\binom{s+1}{2}-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "vasilev-2026-cycle-cube-interior-maximizers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:vasilev-2026-cycle-cube-interior-maximizers:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f894dcccf087066da7c341d937122e8690f57658",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f894dcccf087066da7c341d937122e8690f57658/D5/S3/Combinatorics/Graph/PowerGraphs/CycleCubeIsoperimetry.lean"
+      },
+      "lineage": "collected:vasilev-2026-cycle-cube-interior-maximizers:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vasilev-2026-cycle-cube-interior-maximizers",
+      "scope": "in_scope",
+      "statement": "For $4\\le k\\le n-4$ in $C_n^3$, the maximum is $3k-6$.\nAt $n=8$ exactly the antipodal transversals attain it. For $n\\ge9$\nexactly the intervals do, and the best nonintervals have $3k-7$ edges.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "vasilev-2026-cycle-cube-interior-maximizers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:vasilev-2026-cycle-cube-interior-maximizers:1:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "f894dcccf087066da7c341d937122e8690f57658",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f894dcccf087066da7c341d937122e8690f57658/D5/S3/Combinatorics/Graph/PowerGraphs/CycleCubeIsoperimetry.lean"
+      },
+      "lineage": "collected:vasilev-2026-cycle-cube-interior-maximizers:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vasilev-2026-cycle-cube-interior-maximizers",
+      "scope": "in_scope",
+      "statement": "In the range of Corollary~\\ref{cube}, $3k-e(U)=2b+T+L$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "vasilev-2026-cycle-cube-interior-maximizers"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:vasilev-2026-cycle-cube-interior-maximizers:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "f894dcccf087066da7c341d937122e8690f57658",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/f894dcccf087066da7c341d937122e8690f57658/D5/S3/Combinatorics/Graph/PowerGraphs/CycleCubeIsoperimetry.lean"
+      },
+      "lineage": "collected:vasilev-2026-cycle-cube-interior-maximizers:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "vasilev-2026-cycle-cube-interior-maximizers",
+      "scope": "in_scope",
+      "statement": "In $C_n^2$ for $n\\ge6$ and $3\\le k\\le n-2$ the maximum is $2k-3$.\nIf $k=n-2$, equality holds exactly when the omitted pair is at distance\none or two. Otherwise exactly the intervals maximize, together with the alternating\ntriples at $n=6$, $k=3$. In $C_n^4$ for $5\\le k\\le n-5$ the maximum\nis $4k-10$, attained exactly by antipodal transversals at $n=10$ and\nby intervals for $n\\ge11$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "All maximizers in Vasilev's edge-isoperimetric problem for powers of cycles",
+      "toolchain": null,
+      "version": 1,
+      "work": "vasilev-2026-cycle-cube-interior-maximizers"
+    }
+  ]
+}
